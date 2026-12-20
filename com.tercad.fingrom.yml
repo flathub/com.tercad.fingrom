@@ -38,7 +38,7 @@ modules:
       - install -Dm644 com.tercad.fingrom.metainfo.xml /app/share/appdata/com.tercad.fingrom.metainfo.xml
     sources:
       - type: file
-        url: https://github.com/lyskouski/app-finance/releases/download/v8.7.0/fingrom_Linux.tar.gz
-        sha256: "c28ddde3c5b5899c9af73730785e8da04d7092fd866a32fcdb408269e2648341"
+        url: https://github.com/lyskouski/app-finance/releases/download/v8.8.0/fingrom_Linux.tar.gz
+        sha256: "197890b01697e83a711c2a4a306610e58d6e8066061b0821ab2fbe0ed77ba194"
       - type: file
         path: com.tercad.fingrom.metainfo.xml

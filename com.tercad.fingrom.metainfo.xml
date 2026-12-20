@@ -58,7 +58,7 @@
         <li>Synchronization between devices (P2P)</li>
         <li>Recovery via WebDav or a direct File</li>
         <li>Import from CSV, QIF, OFX, MT940, camt.053 files for Bills and Invoices</li>
-        <li>Bank general integrations: FinTS 4.1 (German banks), SimpleFIN Bridge (US), Enable Banking (EU, PSD2)</li>
+        <li>Bank general integrations: FinTS 4.1 (German banks), SimpleFIN Bridge (US), Enable Banking (EU, PSD2), Plaid (US, CA, UK, EU)</li>
         <li>Bank integrations: Teller, Wise, Investec, Monzo, Starling Bank, Akahu, Up Banking, PrivatBank, Monobank</li>
         <li>Export to Excel (XLSX) file</li>
         <li>Data encryption</li>
@@ -113,13 +113,12 @@
     </screenshot>
   </screenshots>
   <releases>
-    <release version="8.7.0" date="2026-12-19">
+    <release version="8.8.0" date="2026-12-20">
       <description translatable="no">
         <ul>
-          <li>
-            Adding AI Assistants (MCP) on desktop: a local, token-protected server lets Claude and other AI assistants read accounts, 
-            budgets, goals and transactions. Optional permission for an assistant to add Bills, Invoices and Transfers
-          </li>
+          <li>Adding import from other apps: Ivy Wallet, Cashew, YNAB, Mint, Monefy, Spendee, Wallet by BudgetBakers, Firefly III, Actual Budget, Toshl, Bluecoins, Goodbudget</li>
+          <li>Adding Plaid (US, Canada, UK, EU): balances and import of transactions with your own Plaid keys (the free Trial plan allows 10 bank connections)</li>
+          <li>Adding a Flow Chart to account metrics: the income of the previous and the current month and its spending by categories</li>
         </ul>
       </description>
     </release>
